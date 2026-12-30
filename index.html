@@ -45,6 +45,11 @@
             margin-bottom: 25px;
         }
 
+        body.light-mode {
+            background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+            color: #0f172a;
+        }
+
         button {
             padding: 13px 28px;
             border: none;
@@ -82,6 +87,10 @@
             Click Me
         </button>
 
+        <button onclick="toggleTheme()">
+            🌙 Toggle Theme
+        </button>
+
         <div id="message"></div>
     </div>
 
@@ -89,6 +98,10 @@
         function showMessage() {
             document.getElementById("message").innerText =
                 "Hello! Git practice starts here. 🎉";
+        }
+
+        function toggleTheme() {
+            document.body.classList.toggle("light-mode");
         }
     </script>
 
